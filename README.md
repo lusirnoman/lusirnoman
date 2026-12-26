@@ -40,70 +40,20 @@
 
 ---
 
-## 🧪 Featured Projects
+## 🧪 Featured Project
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🔬 blind-dock</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/blind-dock">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=blind-dock&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">Blind docking screening pipeline for antibody-antigen candidates</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">📜 scripts</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/scripts">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=scripts&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">Collection of cryo-EM, Linux DevOps, and automation scripts</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">📝 monolith-blog</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/monolith-blog">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=monolith-blog&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">Monolith — 代码、设计与边缘计算的个人博客</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🤖 hermes-config</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/hermes-config">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=hermes-config&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">Hermes Agent configuration & skills repository</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🧬 virtual-screen</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/scripts/tree/master/virtual-screen">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=scripts&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">MPI-parallel virtual screening with AutoDock Vina</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">⚡ edge-key</h3>
-      <p align="center">
-        <a href="https://github.com/lusirnoman/edge-key">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=lusirnoman&repo=edge-key&theme=tokyonight&hide_border=true" />
-        </a>
-      </p>
-      <p align="center">Cloudflare Workers edge application</p>
-    </td>
-  </tr>
-</table>
+<h3 align="center"><a href="https://github.com/lusirnoman/chimerax-mut-tile">ChimeraX MutTile</a></h3>
+<p align="center">Compare cryo-EM density at corresponding residues across multiple structures in UCSF ChimeraX.</p>
+<p align="center">
+  <a href="https://github.com/lusirnoman/chimerax-mut-tile">
+    <img src="https://raw.githubusercontent.com/lusirnoman/chimerax-mut-tile/main/docs/images/synthetic-grid.png" width="720" alt="Four synthetic models compared at two residue sites in ChimeraX MutTile" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/lusirnoman/chimerax-mut-tile/releases/latest">Download the latest release</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/lusirnoman/chimerax-mut-tile/blob/main/README.zh-CN.md">中文说明</a>
+</p>
 
 ---
 
