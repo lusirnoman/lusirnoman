@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:667eea&height=220&section=header&text=渡鸦&fontSize=80&fontColor=667eea&animation=fadeIn" />
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=渡鸦&fontSize=80&fontColor=fff&animation=fadeIn" />
-    <img width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=渡鸦&fontSize=80&fontColor=fff&animation=fadeIn" width="100%" alt="渡鸦" />
   </picture>
 </div>
 
@@ -140,6 +140,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:0d1117&height=120&section=footer" />
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=120&section=footer" />
-    <img width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=120&section=footer" width="100%" alt="" />
   </picture>
 </div>
