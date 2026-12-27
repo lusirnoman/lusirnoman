@@ -30,11 +30,11 @@
 
 <p align="center">
   <a href="https://lusir.space" target="_blank">
-    <img src="https://img.shields.io/badge/Blog-渡鸦|lusir.space-667eea?style=for-the-badge&logo=jekyll&logoColor=white" />
+    <img alt="渡鸦博客 · lusir.space" src="https://img.shields.io/badge/Blog-渡鸦|lusir.space-667eea?style=for-the-badge&logo=jekyll&logoColor=white" />
   </a>
   &nbsp;&nbsp;
   <a href="https://substracker.lusir.space" target="_blank">
-    <img src="https://img.shields.io/badge/Substracker-00C853?style=for-the-badge&logo=minutemailer&logoColor=white" />
+    <img alt="Subscriptions · Substracker" src="https://img.shields.io/badge/Substracker-00C853?style=for-the-badge&logo=minutemailer&logoColor=white" />
   </a>
 </p>
 
@@ -116,11 +116,11 @@
 
 <p align="center">
   <a href="https://github.com/lusirnoman">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img alt="lusirnoman on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   &nbsp;&nbsp;
   <a href="https://lusir.space">
-    <img src="https://img.shields.io/badge/Blog-lusir.space-667eea?style=for-the-badge&logo=jekyll&logoColor=white" />
+    <img alt="Blog · lusir.space" src="https://img.shields.io/badge/Blog-lusir.space-667eea?style=for-the-badge&logo=jekyll&logoColor=white" />
   </a>
 </p>
 
